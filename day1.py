@@ -1,1 +1,1 @@
-print("this is my first puch on git")
+print("this is my first puch on git hub")
